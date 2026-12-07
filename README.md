@@ -33,6 +33,5 @@
 
 | Project | Description |
 |---|---|
-
 | [Incident Management & Root Cause Analysis](https://github.com/manisha00289/incident-management-root-cause-analysis) | AI-assisted platform for tracking incidents, analyzing root causes, and generating actionable insights |
 | [AWS Healthcare Data Engineering & AI Analytics Platform](https://github.com/manisha00289/aws-healthcare-data-engineering-ai-analytics-platform) | AI-powered healthcare data platform built on AWS using cloud data engineering and GenAI |
